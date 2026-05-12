@@ -602,7 +602,7 @@ const slides = [
     bg: "bg-lab",
     leftChar: { svg: neoSVG('normal'), name: "NEO 🔬" },
     rightChar: { svg: lunaSVG('excited'), name: "LUNA ⚡" },
-    leftBubble: "Neo, ¿qué pasa cuando empujo una caja pesada versus una liviana con la misma fuerza?",
+    leftBubble: "¿Qué pasa si empujo una caja pesada y una liviana con igual fuerza?",
     rightBubble: "¡La caja liviana acelera más! La fuerza, la masa y la aceleración están relacionadas matemáticamente.",
     sfx: "💪 ¡UGH!",
     sfxTop: "18%", sfxLeft: "38%",
@@ -766,11 +766,11 @@ function buildSlide(idx) {
   if(isLast) {
     linkHTML = `<div class="qr-slide">
       <div class="qr-box">
-        <h2>📎 ENLACE AL CÓMIC</h2>
+        <h2> ENLACE AL CÓMIC</h2>
         <p style="font-weight:700;color:#555;margin-bottom:8px;">Haz clic para abrir o comparte este enlace:</p>
-        <div class="link-display" id="linkDisplay">${pageUrl}</div>
+        <div class="link-display" id="linkDisplay">https://abraham0910-25.github.io/comic/</div>
         <button class="copy-btn" onclick="copyLink()">📋 COPIAR ENLACE</button>
-        <a class="open-btn" href="${pageUrl}" target="_blank">🔗 ABRIR EN NUEVA PESTAÑA</a>
+        <a class="open-btn" href="https://abraham0910-25.github.io/laboratorio2/" target="_blank">ABRIR PAGINA PARA CALCULAR LAS LEYES</a>
       </div>
       <p style="color:#FFD700;font-family:'Bangers',cursive;font-size:1rem;letter-spacing:1px;margin-top:8px;">
         ★ Cómic educativo: Las Leyes de Newton ★<br>
@@ -816,7 +816,7 @@ slides.forEach((_,i)=>{
 });
 
 function copyLink(){
-  const url = window.location.href;
+  const url = "https://abraham0910-25.github.io/comic/";
   navigator.clipboard.writeText(url).then(()=>{
     const btn = document.querySelector('.copy-btn');
     btn.textContent = '✅ ¡ENLACE COPIADO!';
@@ -839,4 +839,4 @@ document.addEventListener('keydown', e=>{
 buildSlide(0);
 </script>
 </body>
-</html>
+</html>>
